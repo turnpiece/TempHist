@@ -37,10 +37,10 @@
     "npm": ">=9.0.0"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "firebase": "^13.5.0",
+    "firebase": "^13.5.1",
     "http-proxy-middleware": "^4.2.2"
   },
   "devDependencies": {
@@ -48,13 +48,13 @@
     "@vitest/ui": "^5.0.1",
     "axios": "^1.22.0",
     "clean-css-cli": "^5.6.3",
-    "jsdom": "^31.1.0",
+    "jsdom": "^31.3.0",
     "png-to-ico": "^3.0.2",
     "sass": "^1.109.0",
     "sharp": "^0.35.6",
     "terser": "^5.51.4",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.0.5"
   },
   "overrides": {
